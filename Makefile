@@ -3,7 +3,7 @@
 help:
 	@echo "make setup   - create .venv and install dependencies"
 	@echo "make run     - start the Streamlit app"
-	@echo "make test    - run the 27 unit tests (no Ollama needed)"
+	@echo "make test    - run the 29 unit tests (no Ollama needed)"
 	@echo "make eval    - run the full 51-case benchmark (real models)"
 	@echo "make smoke   - real-model smoke test of the demo conversation"
 	@echo "make clean   - remove caches and generated benchmark output"

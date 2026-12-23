@@ -224,7 +224,7 @@ makes the design portable to another project.
 
 Normal checks:
 
-1. `pytest -q` passes (27 tests).
+1. `pytest -q` passes (29 tests).
 2. `python evaluate.py --sections formation,lifecycle` finishes; lifecycle now reports
    `Lifecycle state changes` and `Duplicate pairs = 0`.
 3. Say "I prefer bullet points" and **do not click anything**. Under the reply, the caption must say
