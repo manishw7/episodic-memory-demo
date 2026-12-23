@@ -66,6 +66,11 @@ six benchmark sections seed memories directly instead of extracting them. Those 
 ranking, not the full user experience. [`docs/RESULTS.md`](docs/RESULTS.md) states exactly what the
 numbers do and do not prove.
 
+**Re-verified on 2026-12-23** with the same local models: the full 51-case suite reproduced the
+headline numbers (formation 17/17, retrieval top-1 69%, MRR 0.846, recall@4 100%, AUROC 0.759,
+grounded answering 100%, causal 3/4, robustness 5/5). Lifecycle type accuracy was 90% in that run.
+Model output varies slightly between runs; the recorded artifacts in `eval_results/` are unchanged.
+
 ## 4. Requirements
 
 | Requirement | Notes |
